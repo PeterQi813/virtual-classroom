@@ -1,0 +1,24 @@
+{
+  "data": {
+    "meta": {
+      "adoptsFrom": {
+        "name": "Classroom",
+        "module": "../classroom"
+      }
+    },
+    "type": "card",
+    "attributes": {
+      "className": "Introduction to Web Development",
+      "subject": "Computer Science / Web Technologies",
+      "instructor": "Dr. Sarah Mitchell",
+      "instructorAvatar": "https://i.pravatar.cc/200?img=32",
+      "schedule": "Mon & Wed, 10:00 AM - 11:30 AM EST",
+      "meetingLink": "https://bbb.example.edu/join/web-dev-101",
+      "capacity": "30",
+      "enrolled": "24",
+      "status": "Active",
+      "bannerUrl": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200&h=400&fit=crop",
+      "description": "A comprehensive introduction to modern web development covering HTML5, CSS3, JavaScript, and React. Students will build real-world projects including a portfolio site, a weather app, and a collaborative task manager.\n\n**Prerequisites:** Basic computer literacy\n\n**By the end of this course, you will:**\n- Build responsive websites from scratch\n- Understand client-server architecture\n- Use modern JavaScript frameworks\n- Deploy applications to the cloud\n- Collaborate using Git and GitHub"
+    }
+  }
+}

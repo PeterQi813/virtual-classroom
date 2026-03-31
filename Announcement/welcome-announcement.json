@@ -1,0 +1,18 @@
+{
+  "data": {
+    "meta": {
+      "adoptsFrom": {
+        "name": "Announcement",
+        "module": "../announcement"
+      }
+    },
+    "type": "card",
+    "attributes": {
+      "headline": "Welcome to Web Development 101!",
+      "author": "Dr. Sarah Mitchell",
+      "date": "2026-02-22",
+      "priority": "Important",
+      "body": "Welcome to **Introduction to Web Development**! I'm thrilled to have you all in this class.\n\n## Getting Started\n\nBefore our first session on Monday, please complete the following:\n\n1. **Install VS Code** — Download from [code.visualstudio.com](https://code.visualstudio.com)\n2. **Install Live Server extension** — Search for it in the VS Code extensions panel\n3. **Create a GitHub account** — We'll use this for submitting assignments\n4. **Join the class chat** — Link has been emailed to you\n\n## Office Hours\n\nI'll hold virtual office hours every **Thursday from 2:00 - 3:30 PM**. Drop in anytime!\n\nLooking forward to a great semester together."
+    }
+  }
+}

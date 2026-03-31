@@ -1,0 +1,23 @@
+{
+  "data": {
+    "meta": {
+      "adoptsFrom": {
+        "name": "Poll",
+        "module": "../poll"
+      }
+    },
+    "type": "card",
+    "attributes": {
+      "question": "Which JavaScript framework are you most excited to learn?",
+      "optionA": "React",
+      "optionB": "Vue.js",
+      "optionC": "Svelte",
+      "optionD": "Angular",
+      "votesA": 12,
+      "votesB": 5,
+      "votesC": 4,
+      "votesD": 3,
+      "status": "Live"
+    }
+  }
+}

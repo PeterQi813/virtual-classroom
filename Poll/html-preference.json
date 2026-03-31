@@ -1,0 +1,23 @@
+{
+  "data": {
+    "meta": {
+      "adoptsFrom": {
+        "name": "Poll",
+        "module": "../poll"
+      }
+    },
+    "type": "card",
+    "attributes": {
+      "question": "Which HTML topic would you like to explore further in our next session?",
+      "optionA": "Semantic HTML & Accessibility",
+      "optionB": "HTML Forms & Validation",
+      "optionC": "HTML5 Canvas & Media",
+      "optionD": "HTML Tables & Data Display",
+      "votesA": 9,
+      "votesB": 7,
+      "votesC": 5,
+      "votesD": 3,
+      "status": "Closed"
+    }
+  }
+}

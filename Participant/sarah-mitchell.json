@@ -1,0 +1,19 @@
+{
+  "data": {
+    "meta": {
+      "adoptsFrom": {
+        "name": "Participant",
+        "module": "../participant"
+      }
+    },
+    "type": "card",
+    "attributes": {
+      "participantName": "Dr. Sarah Mitchell",
+      "email": "s.mitchell@university.edu",
+      "avatar": "https://i.pravatar.cc/200?img=32",
+      "role": "Instructor",
+      "presence": "Online",
+      "bio": "Associate Professor of Computer Science with 12 years of industry experience at Google and Mozilla. Specializes in web technologies, HCI, and CS education. Author of 'Modern Web Development: A Practical Approach'."
+    }
+  }
+}

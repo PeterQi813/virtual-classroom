@@ -1,0 +1,18 @@
+{
+  "data": {
+    "meta": {
+      "adoptsFrom": {
+        "name": "Announcement",
+        "module": "../announcement"
+      }
+    },
+    "type": "card",
+    "attributes": {
+      "headline": "Assignment 1 Due This Friday",
+      "author": "Alex Rodriguez",
+      "date": "2026-02-25",
+      "priority": "Urgent",
+      "body": "Just a reminder that **Assignment 1: Personal Bio Page** is due this **Friday, February 27 at 11:59 PM**.\n\n## Requirements\n- Must use semantic HTML5 elements\n- Include at least one image, one list, and three hyperlinks\n- Page must pass W3C HTML validation\n- Submit via GitHub — push to your `assignments` repo\n\n## Need Help?\n- Drop by office hours on Thursday\n- Post questions in the class chat channel\n- Check the FAQ document in shared resources\n\nDon't leave it to the last minute!"
+    }
+  }
+}

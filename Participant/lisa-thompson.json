@@ -1,0 +1,19 @@
+{
+  "data": {
+    "meta": {
+      "adoptsFrom": {
+        "name": "Participant",
+        "module": "../participant"
+      }
+    },
+    "type": "card",
+    "attributes": {
+      "participantName": "Lisa Thompson",
+      "email": "l.thompson@student.edu",
+      "avatar": "https://i.pravatar.cc/200?img=23",
+      "role": "Student",
+      "presence": "Offline",
+      "bio": "Freshman exploring different areas of CS. Strong background in math and excited to learn how websites work behind the scenes."
+    }
+  }
+}

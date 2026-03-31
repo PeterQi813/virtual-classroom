@@ -1,0 +1,22 @@
+{
+  "data": {
+    "meta": {
+      "adoptsFrom": {
+        "name": "Lesson",
+        "module": "../lesson"
+      }
+    },
+    "type": "card",
+    "attributes": {
+      "lessonTitle": "JavaScript Fundamentals",
+      "lessonNumber": "3",
+      "date": "2026-03-03",
+      "duration": "90 minutes",
+      "topic": "Variables, functions, DOM manipulation, and event handling",
+      "status": "Scheduled",
+      "objectives": "- Declare variables with let, const, and understand scope\n- Write functions (declarations, expressions, arrow functions)\n- Select and manipulate DOM elements\n- Handle user events (click, input, submit)\n- Debug with browser DevTools console",
+      "materials": "- **Slides:** JavaScript Essentials deck\n- **Reading:** javascript.info — The Modern JavaScript Tutorial (Part 1)\n- **Exercise:** Build an interactive to-do list\n- **Live demo:** Building a calculator step-by-step",
+      "notes": ""
+    }
+  }
+}

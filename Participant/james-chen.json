@@ -1,0 +1,19 @@
+{
+  "data": {
+    "meta": {
+      "adoptsFrom": {
+        "name": "Participant",
+        "module": "../participant"
+      }
+    },
+    "type": "card",
+    "attributes": {
+      "participantName": "James Chen",
+      "email": "j.chen@student.edu",
+      "avatar": "https://i.pravatar.cc/200?img=68",
+      "role": "Student",
+      "presence": "Away",
+      "bio": "Junior studying Data Science with a minor in CS. Has experience with Python and is learning web development to build data visualization dashboards."
+    }
+  }
+}

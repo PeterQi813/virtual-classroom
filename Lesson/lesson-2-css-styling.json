@@ -1,0 +1,22 @@
+{
+  "data": {
+    "meta": {
+      "adoptsFrom": {
+        "name": "Lesson",
+        "module": "../lesson"
+      }
+    },
+    "type": "card",
+    "attributes": {
+      "lessonTitle": "CSS Styling & Layout",
+      "lessonNumber": "2",
+      "date": "2026-02-26",
+      "duration": "90 minutes",
+      "topic": "Selectors, box model, flexbox, and responsive design",
+      "status": "Scheduled",
+      "objectives": "- Master CSS selectors and specificity\n- Understand the box model (margin, border, padding, content)\n- Build flexible layouts with Flexbox\n- Create responsive designs with media queries\n- Use CSS custom properties (variables)",
+      "materials": "- **Slides:** CSS Layout Masterclass deck\n- **Reference:** CSS-Tricks Flexbox Guide\n- **Exercise:** Style your bio page with a responsive layout\n- **Challenge:** Recreate a provided mockup using only CSS",
+      "notes": ""
+    }
+  }
+}

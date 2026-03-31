@@ -1,0 +1,22 @@
+{
+  "data": {
+    "meta": {
+      "adoptsFrom": {
+        "name": "Lesson",
+        "module": "../lesson"
+      }
+    },
+    "type": "card",
+    "attributes": {
+      "lessonTitle": "Introduction to React",
+      "lessonNumber": "4",
+      "date": "2026-03-05",
+      "duration": "90 minutes",
+      "topic": "Components, JSX, props, state, and hooks",
+      "status": "Scheduled",
+      "objectives": "- Understand the component-based architecture\n- Write JSX and render dynamic content\n- Pass data between components with props\n- Manage local state with useState\n- Handle side effects with useEffect\n- Build a small React application from scratch",
+      "materials": "- **Slides:** React Fundamentals deck\n- **Reading:** React official docs — Quick Start guide\n- **Starter code:** GitHub repo link (shared in chat)\n- **Exercise:** Build a weather dashboard using a public API\n- **Breakout room activity:** Pair programming on component design",
+      "notes": ""
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "data": {
+    "meta": {
+      "adoptsFrom": {
+        "name": "Lesson",
+        "module": "../lesson"
+      }
+    },
+    "type": "card",
+    "attributes": {
+      "lessonTitle": "HTML Foundations",
+      "lessonNumber": "1",
+      "date": "2026-02-24",
+      "duration": "90 minutes",
+      "topic": "Document structure, semantic HTML, and accessibility basics",
+      "status": "Scheduled",
+      "objectives": "- Understand the role of HTML in web development\n- Write well-structured, semantic HTML documents\n- Use headings, paragraphs, lists, links, and images\n- Apply basic accessibility attributes (alt text, ARIA labels)\n- Validate HTML using W3C validator",
+      "materials": "- **Slides:** HTML Foundations deck (shared in chat)\n- **Reading:** MDN Web Docs — [HTML Basics](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics)\n- **Exercise:** Build a personal bio page using only HTML\n- **Tool:** VS Code with Live Server extension",
+      "notes": ""
+    }
+  }
+}
